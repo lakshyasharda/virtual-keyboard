@@ -31,7 +31,7 @@ virtual-keyboard/
 | assets/
 |--Keyboard logo.jpg
 |
-|--virtual_keyboard.py
+|-- virtual_keyboard.py
 |-- README.md
 |-- requirements.txt
 |-- .gitignore
@@ -57,6 +57,6 @@ pip install -r requirements.txt
 python main.py
 ```
 
-## Author
 
+## Author
 Lakshya Sharda
