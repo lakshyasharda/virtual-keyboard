@@ -8,7 +8,11 @@ class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
         self.setWindowTitle("Virtual Keyboard")
-        icon_path = os.path.join(os.path.dirname(__file__), "Keyboard logo.jpg")
+        icon_path = os.path.join(
+        os.path.dirname(__file__),
+        "assets",
+        "Keyboard logo.jpg"
+        )
         self.setWindowIcon(QIcon(icon_path))
 
         self.display =QLineEdit(self)
