@@ -27,14 +27,14 @@ A simple virtual on-screen keyboard built using **Python** and **PyQt5**. The ap
 
 
 virtual-keyboard/
-│
-├── assets/
-│   └── Keyboard logo.jpg
-│
-├── main.py
-├── README.md
-├── requirements.txt
-└── .gitignore
+|
+| assets/
+|--Keyboard logo.jpg
+|
+|--virtual_keyboard.py
+|-- README.md
+|-- requirements.txt
+|-- .gitignore
 
 
 ## Installation
